@@ -1,0 +1,8 @@
+
+{
+  "name": "RentByk - Premium E-Bike Rental",
+  "description": "A comprehensive bicycle rental application featuring product discovery, rental management, secure checkout, and community features.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
